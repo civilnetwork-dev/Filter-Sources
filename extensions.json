@@ -19,7 +19,7 @@
         "folder": "blocksi",
         "name": "Blocksi Enterprise Edition",
         "id": "ghlpmldmjjhmdgmneoaibbegkjjbonbk",
-        "version": "4.9.21",
+        "version": "4.9.23",
         "updateUrl": "https://clients2.google.com/service/update2/crx",
         "manifestVersion": 3
     },
@@ -187,7 +187,7 @@
         "folder": "loilo",
         "name": "loilo",
         "id": "pabjlbjcgldndnpjnokjakbdofjgnfia",
-        "version": "1.19.0",
+        "version": "1.20.0",
         "updateUrl": "https://clients2.google.com/service/update2/crx",
         "manifestVersion": 3
     },
@@ -219,7 +219,7 @@
         "folder": "securlyClassroom",
         "name": "Securly Classroom",
         "id": "hkobaiihndnbfhbkmjjfbdimfbdcppdh",
-        "version": "2.0.7",
+        "version": "2.0.8",
         "updateUrl": "https://crextnaut.securly.com/subscribers/defaultfrommanifest@securly.com/update-manifest.xml",
         "manifestVersion": 3
     }
